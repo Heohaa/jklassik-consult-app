@@ -1,0 +1,12 @@
+{
+  "name": "consult-app",
+  "version": "1.0.0",
+  "description": "제이클래식 상담 신청 앱 (연습용)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
