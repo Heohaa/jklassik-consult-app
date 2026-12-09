@@ -1,6 +1,7 @@
 // 상담 신청 앱의 서버 프로그램 (Node.js + express)
 const express = require("express");
 const path = require("path");
+require("./db"); // 데이터베이스를 열고, 상담 신청 표가 없으면 만든다
 
 const app = express();
 // 포트(문 번호): 환경변수 PORT가 있으면 그 값, 없으면 3000번

@@ -1,2 +1,5 @@
 # npm install 로 언제든 다시 받을 수 있어서 GitHub에 올리지 않는다
 node_modules/
+
+# 데이터베이스 파일에는 손님 개인정보가 들어가므로 GitHub에 절대 올리지 않는다
+data/
